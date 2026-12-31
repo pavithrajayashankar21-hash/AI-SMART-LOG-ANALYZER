@@ -1,0 +1,2 @@
+ Database connection failure: Verify MySQL service status on port 3306, check connection pool limits, and validate credentials.
+OutOfMemoryError: Increase JVM heap size using -Xmx flag and inspect object retention in heap dumps.
